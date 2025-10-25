@@ -120,6 +120,7 @@
     <Content Include="Content\bootstrap.rtl.css" />
     <Content Include="Content\bootstrap.rtl.min.css" />
     <Content Include="Content\Site.css" />
+    <None Include="Dockerfile" />
     <Content Include="Doctors.aspx" />
     <Content Include="favicon.ico" />
     <Content Include="Feedback.aspx" />
